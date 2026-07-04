@@ -1,0 +1,35 @@
+<script>
+  /**
+   * CreateNewArticle page
+   *
+   * Overall base
+   * @author Nathan Naylin
+   */
+
+  import ArticleForm from "../../../lib/components/ArticleForm.svelte";
+  import GoBack from "../../../lib/components/GoBack.svelte";
+</script>
+
+<svelte:head>
+  <title>Create New Articles</title>
+</svelte:head>
+
+<div class="container">
+  <GoBack />
+  <ArticleForm formTitle="Create New Article" />
+</div>
+
+<style>
+  .container {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem min(30rem, 15%);
+    gap: 1.5rem;
+  }
+
+  @media (max-width: 1200px) {
+    .container {
+      padding: 1rem 5%;
+    }
+  }
+</style>

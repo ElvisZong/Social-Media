@@ -1,0 +1,92 @@
+/* System Fonts as used by GitHub */
+/* body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+} */
+
+:root {
+  --morandi-bg: #fafafa; /* Light grayish background */
+  --morandi-card: #fff8f8; /* Soft pink card background */
+  --morandi-border: #e7cfd0; /* Muted pink border */
+  --morandi-text: #4b2f31; /* Warm brownish text */
+  --morandi-muted: #a58c8d; /* Muted gray-pink for description */
+  --morandi-accent: #b05b6f; /* Main accent pink */
+  --morandi-accent-hover: #984b5e; /* Darker hover pink */
+  --morandi-link: #1e40af; /* Soft blue for links */
+
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+
+  --background: oklch(0.98 0.008 15);
+  --foreground: oklch(0.35 0.02 15);
+  --card: oklch(0.99 0.005 15);
+  --card-foreground: oklch(0.35 0.02 15);
+  --popover: oklch(0.99 0.005 15);
+  --popover-foreground: oklch(0.35 0.02 15);
+  --primary: oklch(0.58 0.11 5);
+  --primary-foreground: oklch(0.99 0.005 15);
+  --secondary: oklch(0.92 0.025 15);
+  --secondary-foreground: oklch(0.35 0.02 15);
+  --muted: oklch(0.94 0.015 15);
+  --muted-foreground: oklch(0.55 0.03 15);
+  --accent: oklch(0.88 0.04 5);
+  --accent-foreground: oklch(0.35 0.02 15);
+  --destructive: oklch(0.55 0.15 15);
+  --destructive-foreground: oklch(0.99 0.005 15);
+  --border: oklch(0.88 0.02 15);
+  --input: transparent;
+  --input-background: oklch(0.96 0.012 15);
+  --switch-background: oklch(0.82 0.03 15);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: oklch(0.58 0.11 5);
+  --chart-1: oklch(0.65 0.12 5);
+  --chart-2: oklch(0.62 0.1 340);
+  --chart-3: oklch(0.68 0.08 25);
+  --chart-4: oklch(0.6 0.09 350);
+  --chart-5: oklch(0.7 0.11 15);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.98 0.008 15);
+  --sidebar-foreground: oklch(0.35 0.02 15);
+  --sidebar-primary: oklch(0.58 0.11 5);
+  --sidebar-primary-foreground: oklch(0.99 0.005 15);
+  --sidebar-accent: oklch(0.92 0.025 15);
+  --sidebar-accent-foreground: oklch(0.35 0.02 15);
+  --sidebar-border: oklch(0.88 0.02 15);
+  --sidebar-ring: oklch(0.58 0.11 5);
+
+  --color-gray-50: oklch(0.985 0.002 247.839);
+  --color-gray-100: oklch(0.967 0.003 264.542);
+  --color-gray-200: oklch(0.928 0.006 264.531);
+  --color-gray-300: oklch(0.872 0.01 258.338);
+  --color-gray-400: oklch(0.707 0.022 261.325);
+  --color-gray-500: oklch(0.551 0.027 264.364);
+  --color-gray-600: oklch(0.446 0.03 256.802);
+  --color-gray-700: oklch(0.373 0.034 259.733);
+
+  --color-red-600: oklch(0.577 0.245 27.325);
+  --color-red-700: oklch(0.505 0.213 27.518);
+  --color-green-600: oklch(0.627 0.194 149.214);
+  --color-green-700: oklch(0.527 0.154 150.069);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-gray-50);
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
